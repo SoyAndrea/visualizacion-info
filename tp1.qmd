@@ -509,3 +509,10 @@ Registro Nacional de las Personas (RENAPER). (s. f.). *Estadística de població
 ### Software
 
 R Core Team. (2025). *R: A Language and Environment for Statistical Computing*. R Foundation for Statistical Computing. https://www.R-project.org/
+
+## Visualización interactiva
+
+El análisis continúa en la segunda entrega, que incorpora nuevas dimensiones de información y un dashboard interactivo desarrollado en Power BI.
+
+
+[Continuar al TP2](tp2.qmd){.btn .btn-primary}

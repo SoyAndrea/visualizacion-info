@@ -1,126 +1,127 @@
-País,ISO3,Carta de ciudadanía,Opción,Total,% por carta
-Venezuela,VEN,14693,3204,17897,82.1
-Bolivia,BOL,8274,3523,11797,70.1
-Perú,PER,8615,1425,10040,85.8
-España,ESP,321,8921,9242,3.5
-Chile,CHL,4524,4437,8961,50.5
-Paraguay,PRY,4802,3202,8004,60.0
-Estados Unidos,USA,133,6294,6427,2.1
-Rep. Dominicana,DOM,5753,169,5922,97.1
-Brasil,BRA,496,3668,4164,11.9
-Colombia,COL,2405,660,3065,78.5
-Uruguay,URY,1139,1600,2739,41.6
-Rusia,RUS,2062,209,2271,90.8
-Cuba,CUB,2098,56,2154,97.4
-México,MEX,116,2003,2119,5.5
-Italia,ITA,195,1921,2116,9.2
-Israel,ISR,20,1978,1998,1.0
-Senegal,SEN,1648,0,1648,100.0
-Francia,FRA,112,1382,1494,7.5
-Ecuador,ECU,668,786,1454,45.9
-Siria,SYR,572,789,1361,42.0
-Ucrania,UKR,867,340,1207,71.8
-Alemania,DEU,60,1099,1159,5.2
-Haití,HTI,844,128,972,86.8
-China,CHN,818,54,872,93.8
-Líbano,LBN,94,741,835,11.3
-Canadá,CAN,23,646,669,3.4
-Suiza,CHE,23,615,638,3.6
-Reino Unido,GBR,26,568,594,4.4
-Australia,AUS,7,509,516,1.4
-Armenia,ARM,502,0,502,100.0
-Costa Rica,CRI,28,272,300,9.3
-India,IND,276,12,288,95.8
-Panamá,PAN,12,266,278,4.3
-Dominica,DMA,240,5,245,98.0
-Países Bajos,NLD,6,188,194,3.1
-Suecia,SWE,13,175,188,6.9
-Guatemala,GTM,37,150,187,19.8
-Bélgica,BEL,21,145,166,12.7
-Bangladés,BGD,162,0,162,100.0
-Nueva Zelanda,NZL,0,159,159,0.0
-El Salvador,SLV,79,53,132,59.8
-Sudáfrica,ZAF,26,104,130,20.0
-Ghana,GHA,128,0,128,100.0
-Nigeria,NGA,119,0,119,100.0
-Turquía,TUR,102,15,117,87.2
-Portugal,PRT,6,106,112,5.4
-Kazajistán,KAZ,100,7,107,93.5
-Bielorrusia,BLR,91,11,102,89.2
-Honduras,HND,48,50,98,49.0
-Nicaragua,NIC,44,53,97,45.4
-Emiratos Árabes Unidos,ARE,9,85,94,9.6
-Marruecos,MAR,93,0,93,100.0
-Egipto,EGY,81,12,93,87.1
-Austria,AUT,18,71,89,20.2
-Grecia,GRC,16,66,82,19.5
-Dinamarca,DNK,5,76,81,6.2
-Japón,JPN,10,69,79,12.7
-Arabia Saudita,SAU,18,59,77,23.4
-Noruega,NOR,0,70,70,0.0
-Kuwait,KWT,8,61,69,11.6
-Pakistán,PAK,68,0,68,100.0
-Polonia,POL,34,33,67,50.7
-Puerto Rico,PRI,0,67,67,0.0
-Argelia,DZA,66,0,66,100.0
-Andorra,AND,0,63,63,0.0
-Laos,LAO,54,0,54,100.0
-Camerún,CMR,54,0,54,100.0
-Irlanda,IRL,0,47,47,0.0
-Finlandia,FIN,0,41,41,0.0
-Irán,IRN,38,0,38,100.0
-Georgia,GEO,16,22,38,42.1
-Chequia,CZE,8,27,35,22.9
-Guinea-Bisáu,GNB,0,34,34,0.0
-Eslovenia,SVN,0,28,28,0.0
-Uzbekistán,UZB,28,0,28,100.0
-Kirguistán,KGZ,27,0,27,100.0
-Túnez,TUN,27,0,27,100.0
-Rumania,ROU,19,7,26,73.1
-Palestina,PSE,18,8,26,69.2
-Corea del Sur,KOR,18,7,25,72.0
-Costa de Marfil,CIV,18,6,24,75.0
-Catar,QAT,8,15,23,34.8
-Hungría,HUN,11,11,22,50.0
-Jordania,JOR,21,0,21,100.0
-Guinea,GIN,21,0,21,100.0
-Chipre,CYP,0,20,20,0.0
-Luxemburgo,LUX,0,20,20,0.0
-Croacia,HRV,6,14,20,30.0
-Bulgaria,BGR,15,5,20,75.0
-Serbia,SRB,11,8,19,57.9
-Angola,AGO,19,0,19,100.0
-Filipinas,PHL,11,7,18,61.1
-Tailandia,THA,10,8,18,55.6
-Vietnam,VNM,17,0,17,100.0
-Singapur,SGP,0,16,16,0.0
-Rep. Dem. del Congo,COD,16,0,16,100.0
-Irak,IRQ,16,0,16,100.0
-Cabo Verde,CPV,10,5,15,66.7
-Mónaco,MCO,0,15,15,0.0
-Albania,ALB,9,5,14,64.3
-Estonia,EST,0,14,14,0.0
-Congo,COG,9,5,14,64.3
-Azerbaiyán,AZE,11,0,11,100.0
-Camboya,KHM,11,0,11,100.0
-Yemen,YEM,10,0,10,100.0
-Moldavia,MDA,10,0,10,100.0
-Letonia,LVA,9,0,9,100.0
-Islandia,ISL,0,9,9,0.0
-Malí,MLI,9,0,9,100.0
-Turkmenistán,TKM,8,0,8,100.0
-Sudán,SDN,8,0,8,100.0
-Zimbabue,ZWE,0,7,7,0.0
-San Marino,SMR,0,7,7,0.0
-Aruba,ABW,0,6,6,0.0
-Liberia,LBR,6,0,6,100.0
-Libia,LBY,6,0,6,100.0
-Malta,MLT,0,6,6,0.0
-Sierra Leona,SLE,6,0,6,100.0
-Hong Kong,HKG,0,5,5,0.0
-Baréin,BHR,0,5,5,0.0
-Burkina Faso,BFA,5,0,5,100.0
-Indonesia,IDN,0,5,5,0.0
-Malasia,MYS,0,5,5,0.0
-Kenia,KEN,5,0,5,100.0
-Mozambique,MOZ,0,5,5,0.0
+País,ISO3,Carta de ciudadanía,Opción,Total,% por carta,Vía predominante,Nota
+Venezuela,VEN,14693,3204,17897,82.1,Mayoría por carta de ciudadanía,
+Bolivia,BOL,8274,3523,11797,70.1,Mayoría por carta de ciudadanía,
+Perú,PER,8615,1425,10040,85.8,Mayoría por carta de ciudadanía,
+España,ESP,321,8921,9242,3.5,Mayoría por opción,
+Chile,CHL,4524,4437,8961,50.5,Mayoría por carta de ciudadanía,
+Paraguay,PRY,4802,3202,8004,60.0,Mayoría por carta de ciudadanía,
+Estados Unidos,USA,133,6294,6427,2.1,Mayoría por opción,
+Rep. Dominicana,DOM,5753,169,5922,97.1,Mayoría por carta de ciudadanía,
+Brasil,BRA,496,3668,4164,11.9,Mayoría por opción,
+Colombia,COL,2405,660,3065,78.5,Mayoría por carta de ciudadanía,
+Uruguay,URY,1139,1600,2739,41.6,Mayoría por opción,
+Rusia,RUS,2062,209,2271,90.8,Mayoría por carta de ciudadanía,
+Cuba,CUB,2098,56,2154,97.4,Mayoría por carta de ciudadanía,
+México,MEX,116,2003,2119,5.5,Mayoría por opción,
+Italia,ITA,195,1921,2116,9.2,Mayoría por opción,
+Israel,ISR,20,1978,1998,1.0,Mayoría por opción,
+Senegal,SEN,1648,0,1648,100.0,Mayoría por carta de ciudadanía,
+Francia,FRA,112,1382,1494,7.5,Mayoría por opción,
+Ecuador,ECU,668,786,1454,45.9,Mayoría por opción,
+Siria,SYR,572,789,1361,42.0,Mayoría por opción,
+Ucrania,UKR,867,340,1207,71.8,Mayoría por carta de ciudadanía,
+Alemania,DEU,60,1099,1159,5.2,Mayoría por opción,
+Haití,HTI,844,128,972,86.8,Mayoría por carta de ciudadanía,
+China,CHN,818,54,872,93.8,Mayoría por carta de ciudadanía,
+Líbano,LBN,94,741,835,11.3,Mayoría por opción,
+Canadá,CAN,23,646,669,3.4,Mayoría por opción,
+Suiza,CHE,23,615,638,3.6,Mayoría por opción,
+Reino Unido,GBR,26,568,594,4.4,Mayoría por opción,
+Australia,AUS,7,509,516,1.4,Mayoría por opción,
+Armenia,ARM,502,0,502,100.0,Mayoría por carta de ciudadanía,
+Costa Rica,CRI,28,272,300,9.3,Mayoría por opción,
+India,IND,276,12,288,95.8,Mayoría por carta de ciudadanía,
+Panamá,PAN,12,266,278,4.3,Mayoría por opción,
+Dominica,DMA,240,5,245,98.0,Mayoría por carta de ciudadanía,
+Países Bajos,NLD,6,188,194,3.1,Mayoría por opción,
+Suecia,SWE,13,175,188,6.9,Mayoría por opción,
+Guatemala,GTM,37,150,187,19.8,Mayoría por opción,
+Bélgica,BEL,21,145,166,12.7,Mayoría por opción,
+Bangladés,BGD,162,0,162,100.0,Mayoría por carta de ciudadanía,
+Nueva Zelanda,NZL,0,159,159,0.0,Mayoría por opción,
+El Salvador,SLV,79,53,132,59.8,Mayoría por carta de ciudadanía,
+Sudáfrica,ZAF,26,104,130,20.0,Mayoría por opción,
+Ghana,GHA,128,0,128,100.0,Mayoría por carta de ciudadanía,
+Nigeria,NGA,119,0,119,100.0,Mayoría por carta de ciudadanía,
+Turquía,TUR,102,15,117,87.2,Mayoría por carta de ciudadanía,
+Portugal,PRT,6,106,112,5.4,Mayoría por opción,
+Kazajistán,KAZ,100,7,107,93.5,Mayoría por carta de ciudadanía,
+Bielorrusia,BLR,91,11,102,89.2,Mayoría por carta de ciudadanía,
+Honduras,HND,48,50,98,49.0,Mayoría por opción,
+Nicaragua,NIC,44,53,97,45.4,Mayoría por opción,
+Emiratos Árabes Unidos,ARE,9,85,94,9.6,Mayoría por opción,
+Marruecos,MAR,93,0,93,100.0,Mayoría por carta de ciudadanía,
+Egipto,EGY,81,12,93,87.1,Mayoría por carta de ciudadanía,
+Austria,AUT,18,71,89,20.2,Mayoría por opción,
+Grecia,GRC,16,66,82,19.5,Mayoría por opción,
+Dinamarca,DNK,5,76,81,6.2,Mayoría por opción,
+Japón,JPN,10,69,79,12.7,Mayoría por opción,
+Arabia Saudita,SAU,18,59,77,23.4,Mayoría por opción,
+Noruega,NOR,0,70,70,0.0,Mayoría por opción,
+Kuwait,KWT,8,61,69,11.6,Mayoría por opción,
+Pakistán,PAK,68,0,68,100.0,Mayoría por carta de ciudadanía,
+Polonia,POL,34,33,67,50.7,Mayoría por carta de ciudadanía,
+Puerto Rico,PRI,0,67,67,0.0,Mayoría por opción,
+Argelia,DZA,66,0,66,100.0,Mayoría por carta de ciudadanía,
+Andorra,AND,0,63,63,0.0,Mayoría por opción,
+Laos,LAO,54,0,54,100.0,Mayoría por carta de ciudadanía,
+Camerún,CMR,54,0,54,100.0,Mayoría por carta de ciudadanía,
+Irlanda,IRL,0,47,47,0.0,Mayoría por opción,
+Finlandia,FIN,0,41,41,0.0,Mayoría por opción,
+Irán,IRN,38,0,38,100.0,Mayoría por carta de ciudadanía,
+Georgia,GEO,16,22,38,42.1,Mayoría por opción,
+Chequia,CZE,8,27,35,22.9,Mayoría por opción,
+Guinea-Bisáu,GNB,0,34,34,0.0,Mayoría por opción,
+Eslovenia,SVN,0,28,28,0.0,Mayoría por opción,
+Uzbekistán,UZB,28,0,28,100.0,Mayoría por carta de ciudadanía,
+Kirguistán,KGZ,27,0,27,100.0,Mayoría por carta de ciudadanía,
+Túnez,TUN,27,0,27,100.0,Mayoría por carta de ciudadanía,
+Rumania,ROU,19,7,26,73.1,Mayoría por carta de ciudadanía,
+Palestina,PSE,18,8,26,69.2,Mayoría por carta de ciudadanía,
+Corea del Sur,KOR,18,7,25,72.0,Mayoría por carta de ciudadanía,
+Costa de Marfil,CIV,18,6,24,75.0,Mayoría por carta de ciudadanía,
+Catar,QAT,8,15,23,34.8,Mayoría por opción,
+Hungría,HUN,11,11,22,50.0,Mayoría por opción,
+Jordania,JOR,21,0,21,100.0,Mayoría por carta de ciudadanía,
+Guinea,GIN,21,0,21,100.0,Mayoría por carta de ciudadanía,
+Chipre,CYP,0,20,20,0.0,Mayoría por opción,
+Luxemburgo,LUX,0,20,20,0.0,Mayoría por opción,
+Croacia,HRV,6,14,20,30.0,Mayoría por opción,
+Bulgaria,BGR,15,5,20,75.0,Mayoría por carta de ciudadanía,
+Serbia,SRB,11,8,19,57.9,Mayoría por carta de ciudadanía,
+Angola,AGO,19,0,19,100.0,Mayoría por carta de ciudadanía,
+Filipinas,PHL,11,7,18,61.1,Mayoría por carta de ciudadanía,
+Tailandia,THA,10,8,18,55.6,Mayoría por carta de ciudadanía,
+Vietnam,VNM,17,0,17,100.0,Mayoría por carta de ciudadanía,
+Singapur,SGP,0,16,16,0.0,Mayoría por opción,
+Rep. Dem. del Congo,COD,16,0,16,100.0,Mayoría por carta de ciudadanía,
+Irak,IRQ,16,0,16,100.0,Mayoría por carta de ciudadanía,
+Cabo Verde,CPV,10,5,15,66.7,Mayoría por carta de ciudadanía,
+Mónaco,MCO,0,15,15,0.0,Mayoría por opción,
+Albania,ALB,9,5,14,64.3,Mayoría por carta de ciudadanía,
+Estonia,EST,0,14,14,0.0,Mayoría por opción,
+Congo,COG,9,5,14,64.3,Mayoría por carta de ciudadanía,
+Azerbaiyán,AZE,11,0,11,100.0,Mayoría por carta de ciudadanía,
+Camboya,KHM,11,0,11,100.0,Mayoría por carta de ciudadanía,
+Yemen,YEM,10,0,10,100.0,Mayoría por carta de ciudadanía,
+Moldavia,MDA,10,0,10,100.0,Mayoría por carta de ciudadanía,
+Letonia,LVA,9,0,9,100.0,Mayoría por carta de ciudadanía,
+Islandia,ISL,0,9,9,0.0,Mayoría por opción,
+Malí,MLI,9,0,9,100.0,Mayoría por carta de ciudadanía,
+Turkmenistán,TKM,8,0,8,100.0,Mayoría por carta de ciudadanía,
+Sudán,SDN,8,0,8,100.0,Mayoría por carta de ciudadanía,
+Zimbabue,ZWE,0,7,7,0.0,Mayoría por opción,
+San Marino,SMR,0,7,7,0.0,Mayoría por opción,
+Aruba,ABW,0,6,6,0.0,Mayoría por opción,
+Liberia,LBR,6,0,6,100.0,Mayoría por carta de ciudadanía,
+Libia,LBY,6,0,6,100.0,Mayoría por carta de ciudadanía,
+Malta,MLT,0,6,6,0.0,Mayoría por opción,
+Sierra Leona,SLE,6,0,6,100.0,Mayoría por carta de ciudadanía,
+Hong Kong,HKG,0,5,5,0.0,Mayoría por opción,
+Baréin,BHR,0,5,5,0.0,Mayoría por opción,
+Burkina Faso,BFA,5,0,5,100.0,Mayoría por carta de ciudadanía,
+Indonesia,IDN,0,5,5,0.0,Mayoría por opción,
+Malasia,MYS,0,5,5,0.0,Mayoría por opción,
+Kenia,KEN,5,0,5,100.0,Mayoría por carta de ciudadanía,
+Mozambique,MOZ,0,5,5,0.0,Mayoría por opción,
+Argentina,ARG,,,,,País receptor,País receptor

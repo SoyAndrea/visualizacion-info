@@ -1,0 +1,53 @@
+---
+title: "Trabajo Final: Data Storytelling con Flourish"
+subtitle: "Maestría en Generación y Análisis de Información Estadística - UNTREF"
+author: 
+ - name: "Andrea Gomez Vargas"
+   orcid: "0009-0007-8745-3967"
+lang: es
+date: "12/14/2026"
+date-format: "DD/MM/YYYY"
+format:
+  html:
+    toc: true
+    number-sections: false
+    theme: cosmo
+    code-fold: true
+  typst:
+    toc: true
+    number-sections: false
+    papersize: a4
+    margin:
+      x: 2.5cm
+      y: 2.5cm
+    fontsize: 11pt
+editor: visual
+---
+
+{{< pagebreak >}}
+
+
+# Nuevos argentinos: una historia visual de las nacionalizaciones en Argentina
+
+Este trabajo final retoma el análisis de las nacionalizaciones en Argentina desarrollado en las dos entregas anteriores y propone una nueva forma de comunicar sus resultados mediante una narrativa visual interactiva.
+
+La primera entrega permitió explorar los datos a través de visualizaciones estáticas en R, mientras que la segunda incorporó un tablero interactivo en Power BI para profundizar en la evolución de las nacionalizaciones y en las características sociodemográficas de las personas nacionalizadas.
+
+En esta última etapa, el foco se desplaza hacia la comunicación visual, mediante una historia desarrollada en Flourish que integra gráficos y recursos narrativos para presentar los resultados de manera secuencial.
+
+## Historia interactiva
+
+
+<div class="flourish-embed flourish-chart" data-src="story/3882815"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/story/3882815/thumbnail" width="100%" alt="visualization" /></noscript></div>
+
+[Explorar Nuevos argentinos en Flourish](https://public.flourish.studio/story/3882815/){.btn .btn-primary target="_blank"}
+
+
+## Entregas anteriores
+
+- [TP1 · Visualización estática en R](https://soyandrea.github.io/visualizacion-info/tp1.html)
+- [TP2 · Dashboard interactivo en Power BI](https://soyandrea.github.io/visualizacion-info/tp2.html)
+
+
+
+

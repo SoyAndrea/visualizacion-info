@@ -29,8 +29,8 @@ website:
             href: tp1.qmd
           - text: "TP2 · Visualización interactiva"
             href: tp2.qmd
-         # - text: "Trabajo final · Flourish"
-         #  href: final.qmd
+          - text: "Trabajo final · Data Storytelling"
+            href: final.qmd
 
   page-footer:
     center: "Maestría en Generación y Análisis de Información Estadística · UNTREF · 2026"

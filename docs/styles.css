@@ -373,3 +373,15 @@ body:has(.portada) main.content {
     font-size: 1.2rem;
   }
 }
+
+
+
+.portada-descripcion {
+  max-width: 900px;
+  margin: 0 auto 2rem;
+  text-align: center;
+  font-size: 0.98rem;
+  line-height: 1.7;
+  color: var(--texto);
+}
+

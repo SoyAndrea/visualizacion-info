@@ -35,11 +35,32 @@
     "text": "Dashboard interactivo\nEl tablero fue desarrollado en Power BI y se organiza en dos páginas que permiten explorar distintas dimensiones de las nacionalizaciones en Argentina.\n\nPágina 1. Orígenes y evolución\nEsta página recupera las visualizaciones estáticas de la primera entrega e incorpora un segmentador de año que permite actualizar los gráficos según el período seleccionado. Se presentan los principales países de nacimiento por vía de nacionalización, su evolución temporal y un conjunto de indicadores de síntesis que responden dinámicamente a los filtros aplicados.\n\n\n\nPágina 2. Perfil sociodemográfico\nEsta página amplía el análisis mediante la incorporación de información sociodemográfica. Presenta la distribución por sexo y grupos de edad al momento del trámite del primer DNI argentino, permitiendo comparar los perfiles según la vía de nacionalización. Los resultados corresponden al total de personas nacionalizadas que tramitaron su primer DNI como argentinas durante el período 2013–2025.\n\n\n\n\n\n\n\nNota\n\n\n\nEl dashboard interactivo fue desarrollado en Power BI Desktop en un archivo .pbix."
   },
   {
+    "objectID": "tp2.html#del-análisis-interactivo-a-la-narrativa-visual",
+    "href": "tp2.html#del-análisis-interactivo-a-la-narrativa-visual",
+    "title": "Trabajo Practico 2: Dashboard interactivo",
+    "section": "Del análisis interactivo a la narrativa visual",
+    "text": "Del análisis interactivo a la narrativa visual\nEl trabajo final retoma el recorrido de las entregas anteriores y presenta los resultados mediante una historia interactiva desarrollada en Flourish.\nExplorar el trabajo final"
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "NUEVOS ARGENTINOS",
     "section": "",
-    "text": "Andrea Gomez Vargas\n\n\nNUEVOS ARGENTINOS\n\nUn análisis de las nacionalizaciones en Argentina, 2013–2025\n\n\n\n\n\n\n\nTrabajo Práctico 1\nVisualización estática en R\n\nExplorar\n\n\n\n\n\nTrabajo Práctico 2\nDashboard en PowerBI\n\nExplorar\n\n\n\n\n\nTrabajo final\nData Storytelling con Flourish\n\nPróximamente"
+    "text": "Andrea Gomez Vargas\n\n\nNUEVOS ARGENTINOS\n\nUn análisis de las nacionalizaciones en Argentina, 2013–2025\n\n\n\n\nA partir de datos abiertos del Registro Nacional de las Personas (RENAPER), este proyecto aborda las nacionalizaciones en Argentina mediante tres enfoques complementarios: la exploración de datos con visualizaciones estáticas en R, el análisis interactivo con Power BI y la construcción de una narrativa visual con Flourish.\n\n\n\n\n\nTrabajo Práctico 1\nVisualización estática en R\n\nExplorar\n\n\n\n\n\nTrabajo Práctico 2\nDashboard en PowerBI\n\nExplorar\n\n\n\n \n\nTrabajo final\nData Storytelling con Flourish\n\nExplorar"
+  },
+  {
+    "objectID": "final.html#historia-interactiva",
+    "href": "final.html#historia-interactiva",
+    "title": "Trabajo Final: Data Storytelling con Flourish",
+    "section": "Historia interactiva",
+    "text": "Historia interactiva\n\n\n\n\n\n\nExplorar Nuevos argentinos en Flourish"
+  },
+  {
+    "objectID": "final.html#entregas-anteriores",
+    "href": "final.html#entregas-anteriores",
+    "title": "Trabajo Final: Data Storytelling con Flourish",
+    "section": "Entregas anteriores",
+    "text": "Entregas anteriores\n\nTP1 · Visualización estática en R\nTP2 · Dashboard interactivo en Power BI"
   },
   {
     "objectID": "tp1.html#introducción-la-nacionalización-en-argentina",
@@ -82,5 +103,12 @@
     "title": "Trabajo Practico 1: El modelo de visualización de Ben Fry",
     "section": "Referencias",
     "text": "Referencias\n\nBibliografía\nFry, B. (2008). Visualizing Data: Exploring and Explaining Data with the Processing Environment. O’Reilly Media.\n\n\nNormativa\nLey N° 346 de Ciudadanía y Naturalización. (1869). República Argentina.\nDecreto N° 3213/1984. Reglamentación de la Ley N° 346. República Argentina.\nDecreto N° 1501/2009. República Argentina.\nRegistro Nacional de las Personas. Resolución N° 1800/2009.\nRegistro Nacional de las Personas. Resolución N° 585/2012.\n\n\nFuentes de datos\nRegistro Nacional de las Personas (RENAPER). (s. f.). Cantidad de trámites de DNI argentino por nacionalidad, país y año [Conjunto de datos]. Portal de datos abiertos del RENAPER. Recuperado el 20 de octubre de 2026, de https://datosabiertos.renaper.gob.ar/Cantidad_de_tramites_de_DNI_argentino_por_nacionalidad_pais_anio.csv\nRegistro Nacional de las Personas (RENAPER). (s. f.). Estadística de población. https://www.argentina.gob.ar/interior/renaper/estadistica-de-poblacion\n\n\nSoftware\nR Core Team. (2025). R: A Language and Environment for Statistical Computing. R Foundation for Statistical Computing. https://www.R-project.org/"
+  },
+  {
+    "objectID": "tp1.html#visualización-interactiva",
+    "href": "tp1.html#visualización-interactiva",
+    "title": "Trabajo Practico 1: El modelo de visualización de Ben Fry",
+    "section": "Visualización interactiva",
+    "text": "Visualización interactiva\nEl análisis continúa en la segunda entrega, que incorpora nuevas dimensiones de información y un dashboard interactivo desarrollado en Power BI.\nContinuar al TP2"
   }
 ]

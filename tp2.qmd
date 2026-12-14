@@ -89,8 +89,12 @@ Esta página amplía el análisis mediante la incorporación de información soc
 
 ![](images/hoja2.png)
 
-
-::: {.callout-note}
+::: callout-note
 El dashboard interactivo fue desarrollado en Power BI Desktop en un archivo `.pbix`.
 :::
 
+## Del análisis interactivo a la narrativa visual
+
+El trabajo final retoma el recorrido de las entregas anteriores y presenta los resultados mediante una historia interactiva desarrollada en Flourish.
+
+[Explorar el trabajo final](final.qmd){.btn .btn-primary}

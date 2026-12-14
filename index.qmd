@@ -19,6 +19,12 @@ Un análisis de las nacionalizaciones en Argentina, 2013–2025
 
 :::
 
+<p class="portada-descripcion">
+
+A partir de datos abiertos del Registro Nacional de las Personas (RENAPER), este proyecto aborda las nacionalizaciones en Argentina mediante tres enfoques complementarios: la exploración de datos con visualizaciones estáticas en R, el análisis interactivo con Power BI y la construcción de una narrativa visual con Flourish.
+
+</p>
+
 ::: {.grid-entregas}
 
 ::: {.entrega .entrega-visual}
@@ -52,6 +58,7 @@ Dashboard en PowerBI
 ::: {.entrega .entrega-visual}
 
 ![](images/flourish.png){.logo-herramienta}
+<br>
 
 ### Trabajo final
 
@@ -59,7 +66,7 @@ Data Storytelling con Flourish
 
 <br>
 
-*Próximamente*
+[Explorar](final.qmd){.boton-entrega}
 
 :::
 
